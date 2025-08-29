@@ -26,6 +26,7 @@ wheels/
 share/python-wheels/
 *.egg-info/
 .installed.cfg
+test_scripts
 *.egg
 MANIFEST
 
